@@ -1,0 +1,56 @@
+name: monitoring_rs_mesra
+description: "Aplikasi monitoring kebersihan RS Mesra."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # HTTP & networking
+  dio: ^5.7.0
+  pretty_dio_logger: ^1.4.0
+
+  # State management
+  provider: ^6.1.2
+
+  # Local storage (token simpan di sini)
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+
+  # QR Code scanner & generator
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+
+  # Image picker (upload foto laporan)
+  image_picker: ^1.1.2
+
+  # Date formatting
+  intl: ^0.20.0
+
+  # Cached network image
+  cached_network_image: ^3.4.1
+
+  # Icons tambahan
+  flutter_svg: ^2.0.10+1
+
+  # Simpan gambar ke galeri
+  screenshot: ^3.0.0
+  gal: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
